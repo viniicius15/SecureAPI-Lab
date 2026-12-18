@@ -1,0 +1,17 @@
+﻿node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Configuracoes locais de ferramentas de IA
+.agents/
+.claude/
+.cursor/
+.devin/
+
+# Backup temporario
+package-lock.before-audit.json
